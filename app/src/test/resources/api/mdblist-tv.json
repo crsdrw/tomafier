@@ -1,0 +1,15 @@
+[
+  {"id": 23498, "type": "show", "ids": {"tmdb": 27, "trakt": 5}, "ratings": [
+    {"source": "tomatoes", "url": "/tv/ignored"},
+    {"source": "tomatoes", "score": "100", "url": "/tv/quoted_score"},
+    {"source": "tomatoes", "score": {"text": "not numeric"}},
+    {"source": "tomatoes", "score": 104, "url": "/tv/out_of_range"},
+    {"source": "tomatoes", "score": 97, "url": "5000"},
+    {"source": "popcorn", "score": 0, "url": "/tv/winter_signal"},
+    {"source": "tmdb", "score": 67}
+  ]},
+  {"id": 27, "type": "show", "ids": {"tmdb": 20}, "ratings": [{"source": "tomatoes"}]},
+  {"id": 300, "type": "movie", "ids": {"tmdb": 21}, "ratings": [{"source": "tomatoes", "score": 51}]},
+  {"id": 21, "type": "show", "ratings": [{"source": "tomatoes", "score": 12}]},
+  {"id": 8750, "type": "show", "ids": {"tmdb": 8750}, "ratings": [{"source": "tomatoes", "score": 80}]}
+]

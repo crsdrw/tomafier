@@ -1,0 +1,10 @@
+{
+  "page": 1,
+  "total_results": 4,
+  "results": [
+    {"id": 19, "name": "Winter Signal Special", "first_air_date": "2008-01-01", "poster_path": "/special.jpg", "popularity": 950.0},
+    {"id": 27, "name": "Winter Signal", "first_air_date": "2008-01-01", "poster_path": "/signal.jpg", "popularity": 12.1},
+    {"id": 20, "name": "Winter Signal", "first_air_date": "2017-03-19", "poster_path": null, "popularity": 100.2},
+    {"id": 21, "name": "Winter Signal", "first_air_date": "", "poster_path": "//elsewhere.example/untrusted.jpg", "popularity": 90}
+  ]
+}

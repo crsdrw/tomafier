@@ -1,0 +1,15 @@
+{
+  "id": "test-completion",
+  "provider": "test-provider",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "{\"items\":[{\"title\":\"  Winter   Signal  \",\"year\":2008},{\"title\":\"winter signal\",\"year\":2009},{\"title\":\"Sound of Snow\",\"year\":null},{\"title\":\" \",\"year\":null}]}"
+      }
+    }
+  ],
+  "usage": {"completion_tokens": 70}
+}
